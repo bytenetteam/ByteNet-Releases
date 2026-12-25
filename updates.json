@@ -1,14 +1,14 @@
 {
     "schemaVersion":  1,
-    "updatedAt":  "2026-12-25T09:44:24Z",
+    "updatedAt":  "2026-12-25T09:58:12Z",
     "lite":  {
-                 "version":  "1.4.2",
-                 "url":  "https://github.com/bytenetteam/ByteNet-Releases/releases/download/lite-v1.4.2/ByteNetLite.exe",
-                 "sha256":  "460d75216a8601197099bb632cafa0dba6760435875d74d43a81873c373bc201",
-                 "size":  3492864,
-                 "notes":  "ByteNet PC Lite v1.4.2.",
-                 "publishedAt":  "2026-12-25T07:29:30Z",
-                 "releaseUrl":  "https://github.com/bytenetteam/ByteNet-Releases/releases/tag/lite-v1.4.2",
+                 "version":  "1.4.3",
+                 "url":  "https://github.com/bytenetteam/ByteNet-Releases/releases/download/lite-v1.4.3/ByteNetLite.exe",
+                 "sha256":  "e3cafc8065227429088bc44d896bfa46e3b89ed614c4ef5f53dd081f5eecf99e",
+                 "size":  3497472,
+                 "notes":  "Drag to organize My List items directly from the Home row with smooth edge auto-scroll.",
+                 "publishedAt":  "2026-12-25T09:58:12Z",
+                 "releaseUrl":  "https://github.com/bytenetteam/ByteNet-Releases/releases/tag/lite-v1.4.3",
                  "mandatory":  false
              },
     "mobile":  {
