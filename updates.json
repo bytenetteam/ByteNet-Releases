@@ -1,25 +1,25 @@
 {
     "schemaVersion":  1,
-    "updatedAt":  "2026-12-25T11:44:07Z",
+    "updatedAt":  "2026-12-25T14:20:15Z",
     "lite":  {
-                 "version":  "1.4.5",
-                 "url":  "https://github.com/bytenetteam/ByteNet-Releases/releases/download/lite-v1.4.5/ByteNetLite.exe",
-                 "sha256":  "9304eea2b23fab9cee34d894c5c0a4c733e82e30dd05b5405f459deee0865849",
-                 "size":  3510784,
-                 "notes":  "Drag to organize playlists and playlist items with live cloud sync, plus Shift+Click quick-remove confirmation.",
-                 "publishedAt":  "2026-12-25T11:44:07Z",
-                 "releaseUrl":  "https://github.com/bytenetteam/ByteNet-Releases/releases/tag/lite-v1.4.5",
+                 "version":  "1.4.6",
+                 "url":  "https://github.com/bytenetteam/ByteNet-Releases/releases/download/lite-v1.4.6/ByteNetLite.exe",
+                 "sha256":  "c5db880b7d697d02b77c6f010fb1e40ab183d3f7b85293097e4235c41bd65efc",
+                 "size":  3537408,
+                 "notes":  "Added multi-account switching, Gmail/password login alongside quick Google sign-in, and search to add movies and shows directly inside playlists.",
+                 "publishedAt":  "2026-12-25T14:20:15Z",
+                 "releaseUrl":  "https://github.com/bytenetteam/ByteNet-Releases/releases/tag/lite-v1.4.6",
                  "mandatory":  false
              },
     "mobile":  {
-                   "version":  "3.0.5",
-                   "versionCode":  5,
-                   "url":  "https://github.com/bytenetteam/ByteNet-Releases/releases/download/mobile-v3.0.5/ByteNet-Mobile.apk",
-                   "sha256":  "6797cd7402fba9e4c4a03da02db7689968b6bc16a4020c29152e2ad90879f780",
-                   "size":  31683521,
-                   "notes":  "Hold and drag to organize playlists and items with live cloud sync, clean stacked playlist cards without badge clipping, and hold-to-remove confirmation.",
-                   "publishedAt":  "2026-12-25T11:44:07Z",
-                   "releaseUrl":  "https://github.com/bytenetteam/ByteNet-Releases/releases/tag/mobile-v3.0.5",
+                   "version":  "3.0.6",
+                   "versionCode":  6,
+                   "url":  "https://github.com/bytenetteam/ByteNet-Releases/releases/download/mobile-v3.0.6/ByteNet-Mobile.apk",
+                   "sha256":  "89c3d0f2e6a87e41468372dcb78623106ec847b29ba37a866ac43c952d448fb9",
+                   "size":  31704891,
+                   "notes":  "Added multi-account switching, Gmail/password login alongside quick Google sign-in, in-playlist title search, and moved downloads into the Download Manager beta extension.",
+                   "publishedAt":  "2026-12-25T14:20:15Z",
+                   "releaseUrl":  "https://github.com/bytenetteam/ByteNet-Releases/releases/tag/mobile-v3.0.6",
                    "mandatory":  false
                }
 }
