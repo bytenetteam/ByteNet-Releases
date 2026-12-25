@@ -1,25 +1,25 @@
 {
     "schemaVersion":  1,
-    "updatedAt":  "2026-12-25T07:09:02Z",
+    "updatedAt":  "2026-12-25T07:29:31Z",
     "lite":  {
-                 "version":  "1.0.0",
-                 "url":  "https://github.com/bytenetteam/ByteNet-Releases/releases/download/v1.0.0/ByteNetLite.exe",
-                 "sha256":  "e77ca6da361704d95c933e90035d8bcbfd97124e633e7ebc3c4667402074b57d",
+                 "version":  "1.4.2",
+                 "url":  "https://github.com/bytenetteam/ByteNet-Releases/releases/download/lite-v1.4.2/ByteNetLite.exe",
+                 "sha256":  "460d75216a8601197099bb632cafa0dba6760435875d74d43a81873c373bc201",
                  "size":  3492864,
-                 "notes":  "Initial release with built-in updates for ByteNet PC Lite and ByteNet Mobile.",
-                 "publishedAt":  "2026-12-25T07:09:02Z",
-                 "releaseUrl":  "https://github.com/bytenetteam/ByteNet-Releases/releases/tag/v1.0.0",
+                 "notes":  "ByteNet PC Lite v1.4.2.",
+                 "publishedAt":  "2026-12-25T07:29:30Z",
+                 "releaseUrl":  "https://github.com/bytenetteam/ByteNet-Releases/releases/tag/lite-v1.4.2",
                  "mandatory":  false
              },
     "mobile":  {
-                   "version":  "1.0.0",
+                   "version":  "3.0.1",
                    "versionCode":  1,
-                   "url":  "https://github.com/bytenetteam/ByteNet-Releases/releases/download/v1.0.0/ByteNet-Mobile.apk",
-                   "sha256":  "d13e9e5bf019d740ebec6c35a1095139bf866834ed3ce0341bfca5f604ad2e20",
-                   "size":  31674480,
-                   "notes":  "Initial release with built-in updates for ByteNet PC Lite and ByteNet Mobile.",
-                   "publishedAt":  "2026-12-25T07:09:02Z",
-                   "releaseUrl":  "https://github.com/bytenetteam/ByteNet-Releases/releases/tag/v1.0.0",
+                   "url":  "https://github.com/bytenetteam/ByteNet-Releases/releases/download/mobile-v3.0.1/ByteNet-Mobile.apk",
+                   "sha256":  "264963066aa63a370be524b85203b30d9484faeda405800b3a3feaf3d44f1028",
+                   "size":  31674362,
+                   "notes":  "ByteNet Mobile v3.0.1.",
+                   "publishedAt":  "2026-12-25T07:29:31Z",
+                   "releaseUrl":  "https://github.com/bytenetteam/ByteNet-Releases/releases/tag/mobile-v3.0.1",
                    "mandatory":  false
                }
 }
