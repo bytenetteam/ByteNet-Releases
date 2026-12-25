@@ -1,6 +1,6 @@
 {
     "schemaVersion":  1,
-    "updatedAt":  "2026-12-25T07:29:31Z",
+    "updatedAt":  "2026-12-25T09:02:26Z",
     "lite":  {
                  "version":  "1.4.2",
                  "url":  "https://github.com/bytenetteam/ByteNet-Releases/releases/download/lite-v1.4.2/ByteNetLite.exe",
@@ -12,14 +12,14 @@
                  "mandatory":  false
              },
     "mobile":  {
-                   "version":  "3.0.1",
-                   "versionCode":  1,
-                   "url":  "https://github.com/bytenetteam/ByteNet-Releases/releases/download/mobile-v3.0.1/ByteNet-Mobile.apk",
-                   "sha256":  "264963066aa63a370be524b85203b30d9484faeda405800b3a3feaf3d44f1028",
-                   "size":  31674362,
-                   "notes":  "ByteNet Mobile v3.0.1.",
-                   "publishedAt":  "2026-12-25T07:29:31Z",
-                   "releaseUrl":  "https://github.com/bytenetteam/ByteNet-Releases/releases/tag/mobile-v3.0.1",
+                   "version":  "3.0.2",
+                   "versionCode":  2,
+                   "url":  "https://github.com/bytenetteam/ByteNet-Releases/releases/download/mobile-v3.0.2/ByteNet-Mobile.apk",
+                   "sha256":  "4edb25903d9bf66ca517b00b6b3bc4dc18a3ea08eda690843c40392ba67c058b",
+                   "size":  31674375,
+                   "notes":  "Arrow view changes.",
+                   "publishedAt":  "2026-12-25T09:02:26Z",
+                   "releaseUrl":  "https://github.com/bytenetteam/ByteNet-Releases/releases/tag/mobile-v3.0.2",
                    "mandatory":  false
                }
 }
