@@ -1,25 +1,25 @@
 {
     "schemaVersion":  1,
-    "updatedAt":  "2026-12-25T11:11:51Z",
+    "updatedAt":  "2026-12-25T11:44:07Z",
     "lite":  {
-                 "version":  "1.4.4",
-                 "url":  "https://github.com/bytenetteam/ByteNet-Releases/releases/download/lite-v1.4.4/ByteNetLite.exe",
-                 "sha256":  "c89274b2d4012f22e95c881ac8b8c5468bed6a8dbea9da7e78d5a7691b284066",
-                 "size":  3502080,
-                 "notes":  "Removed WebStreamr and Nuvio, added live cloud sync for Core Settings, and moved Extra Player Preferences above Advanced Player Controls.",
-                 "publishedAt":  "2026-12-25T11:11:51Z",
-                 "releaseUrl":  "https://github.com/bytenetteam/ByteNet-Releases/releases/tag/lite-v1.4.4",
+                 "version":  "1.4.5",
+                 "url":  "https://github.com/bytenetteam/ByteNet-Releases/releases/download/lite-v1.4.5/ByteNetLite.exe",
+                 "sha256":  "9304eea2b23fab9cee34d894c5c0a4c733e82e30dd05b5405f459deee0865849",
+                 "size":  3510784,
+                 "notes":  "Drag to organize playlists and playlist items with live cloud sync, plus Shift+Click quick-remove confirmation.",
+                 "publishedAt":  "2026-12-25T11:44:07Z",
+                 "releaseUrl":  "https://github.com/bytenetteam/ByteNet-Releases/releases/tag/lite-v1.4.5",
                  "mandatory":  false
              },
     "mobile":  {
-                   "version":  "3.0.4",
-                   "versionCode":  4,
-                   "url":  "https://github.com/bytenetteam/ByteNet-Releases/releases/download/mobile-v3.0.4/ByteNet-Mobile.apk",
-                   "sha256":  "57e5a40c178ac1edb76dd3ed2c821563e077d37e1e1bf119702ec9cf9c944d91",
-                   "size":  31678622,
-                   "notes":  "Removed WebStreamr and Nuvio, added live cloud sync for Core Settings, and added Extra Player Preferences above Advanced Player Controls.",
-                   "publishedAt":  "2026-12-25T11:11:51Z",
-                   "releaseUrl":  "https://github.com/bytenetteam/ByteNet-Releases/releases/tag/mobile-v3.0.4",
+                   "version":  "3.0.5",
+                   "versionCode":  5,
+                   "url":  "https://github.com/bytenetteam/ByteNet-Releases/releases/download/mobile-v3.0.5/ByteNet-Mobile.apk",
+                   "sha256":  "6797cd7402fba9e4c4a03da02db7689968b6bc16a4020c29152e2ad90879f780",
+                   "size":  31683521,
+                   "notes":  "Hold and drag to organize playlists and items with live cloud sync, clean stacked playlist cards without badge clipping, and hold-to-remove confirmation.",
+                   "publishedAt":  "2026-12-25T11:44:07Z",
+                   "releaseUrl":  "https://github.com/bytenetteam/ByteNet-Releases/releases/tag/mobile-v3.0.5",
                    "mandatory":  false
                }
 }
