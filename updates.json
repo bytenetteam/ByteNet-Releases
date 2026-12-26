@@ -1,25 +1,25 @@
 {
     "schemaVersion":  1,
-    "updatedAt":  "2026-12-26T08:56:57Z",
+    "updatedAt":  "2026-12-26T09:36:01Z",
     "lite":  {
-                 "version":  "1.4.7",
-                 "url":  "https://github.com/bytenetteam/ByteNet-Releases/releases/download/lite-v1.4.7/ByteNetLite.exe",
-                 "sha256":  "fdf58aeaf9676ffd578d31723ba8680261a1d18c71ee0a359b1db0c1b3bea7ba",
-                 "size":  3547648,
-                 "notes":  "Added in-app Google sign-in window, hardened account switching security, added confirmation prompts when removing saved accounts, and cleaned up UI casing across the app.",
-                 "publishedAt":  "2026-12-26T08:56:57Z",
-                 "releaseUrl":  "https://github.com/bytenetteam/ByteNet-Releases/releases/tag/lite-v1.4.7",
+                 "version":  "1.4.8",
+                 "url":  "https://github.com/bytenetteam/ByteNet-Releases/releases/download/lite-v1.4.8/ByteNetLite.exe",
+                 "sha256":  "a263850788807e0bac400018238e3961b0294c810906123df13027a5bb3ff7f3",
+                 "size":  3550720,
+                 "notes":  "Enforced strict mandatory update lockout until updated, and added download removal confirmation with Shift+Click quick delete.",
+                 "publishedAt":  "2026-12-26T09:36:01Z",
+                 "releaseUrl":  "https://github.com/bytenetteam/ByteNet-Releases/releases/tag/lite-v1.4.8",
                  "mandatory":  true
              },
     "mobile":  {
-                   "version":  "3.0.7",
-                   "versionCode":  7,
-                   "url":  "https://github.com/bytenetteam/ByteNet-Releases/releases/download/mobile-v3.0.7/ByteNet-Mobile.apk",
-                   "sha256":  "77caeafc3160c3f0290f63af6e39edbc316c0ca7e300849b19e3c41f14834a37",
-                   "size":  31707806,
-                   "notes":  "Added in-app Google sign-in, profile pictures and removal confirmation for saved accounts, hardened account switching security, live custom accent updates, fixed Download Manager layout and switches, restored Downloads tab placement, grid-aligned pinned extensions, saved keyboard-safe Remote local IP, and cleaned up UI casing.",
-                   "publishedAt":  "2026-12-26T08:56:57Z",
-                   "releaseUrl":  "https://github.com/bytenetteam/ByteNet-Releases/releases/tag/mobile-v3.0.7",
+                   "version":  "3.0.8",
+                   "versionCode":  8,
+                   "url":  "https://github.com/bytenetteam/ByteNet-Releases/releases/download/mobile-v3.0.8/ByteNet-Mobile.apk",
+                   "sha256":  "4a64b9877834ed0d4fe72f921f7c193bbdeb6de7fbc7ec6c0f472c6cabb05a48",
+                   "size":  31720676,
+                   "notes":  "Enforced strict mandatory update lockout until updated, added download removal confirmation with Hold quick delete, removed Auto-Remove Watched Episodes, added offline subtitle selection and sidecar downloads, and added exact file size probing for direct and HLS streams.",
+                   "publishedAt":  "2026-12-26T09:36:01Z",
+                   "releaseUrl":  "https://github.com/bytenetteam/ByteNet-Releases/releases/tag/mobile-v3.0.8",
                    "mandatory":  true
                }
 }
