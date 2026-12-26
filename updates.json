@@ -1,13 +1,13 @@
 {
     "schemaVersion":  1,
-    "updatedAt":  "2026-12-26T10:21:21Z",
+    "updatedAt":  "2026-12-26T10:46:21Z",
     "lite":  {
                  "version":  "1.4.9",
                  "url":  "https://github.com/bytenetteam/ByteNet-Releases/releases/download/lite-v1.4.9/ByteNetLite.exe",
-                 "sha256":  "4c5ea6f52d8b5d09cad201031b7457dc75e1bdd1601b4b175434496037d484a2",
-                 "size":  3604992,
-                 "notes":  "Added Discord Rich Presence extension with live Watching status, timestamps, and privacy controls; added Franchise Collection rows on movie details pages; added synced Watch Stats in Profile; and added Shareable Playlists with cloud share codes (PL-XXXXXX) and preview import.",
-                 "publishedAt":  "2026-12-26T10:21:21Z",
+                 "sha256":  "f543ed3927c5430fde6a24b95d5e7032b8cd3f414bfb01831800da54e0d356f4",
+                 "size":  3592192,
+                 "notes":  "Added Show Activity in Discord under Settings -\u003e External Application Preferences with fitted poster artwork and privacy controls; added synced Watch Stats in Profile; added Shareable Playlists with cloud share codes (PL-XXXXXX) and preview import; and smoothed playlist drag-to-reorder.",
+                 "publishedAt":  "2026-12-26T10:46:21Z",
                  "releaseUrl":  "https://github.com/bytenetteam/ByteNet-Releases/releases/tag/lite-v1.4.9",
                  "mandatory":  false
              },
@@ -15,10 +15,10 @@
                    "version":  "3.0.9",
                    "versionCode":  9,
                    "url":  "https://github.com/bytenetteam/ByteNet-Releases/releases/download/mobile-v3.0.9/ByteNet-Mobile.apk",
-                   "sha256":  "51485a1aa8d4f25f3e2c9e6872bc0df9f739f7e0d908401794610bff5d6cc1b0",
-                   "size":  31736952,
-                   "notes":  "Added Franchise Collection rows on movie details pages, added synced Watch Stats in Settings, and added Shareable Playlists with cloud share codes (PL-XXXXXX), preview import, copy, and native share.",
-                   "publishedAt":  "2026-12-26T10:21:21Z",
+                   "sha256":  "dcd228046eba7022d154b4b70439c7cc4c2674d3c8cd0661cc01730a1f84b515",
+                   "size":  31732536,
+                   "notes":  "Added synced Watch Stats in Settings, and added Shareable Playlists with cloud share codes (PL-XXXXXX), preview import, copy, and native share.",
+                   "publishedAt":  "2026-12-26T10:46:21Z",
                    "releaseUrl":  "https://github.com/bytenetteam/ByteNet-Releases/releases/tag/mobile-v3.0.9",
                    "mandatory":  false
                }
