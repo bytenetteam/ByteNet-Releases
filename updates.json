@@ -1,25 +1,25 @@
 {
     "schemaVersion":  1,
-    "updatedAt":  "2026-12-26T10:46:21Z",
+    "updatedAt":  "2026-12-26T12:10:18Z",
     "lite":  {
-                 "version":  "1.4.9",
-                 "url":  "https://github.com/bytenetteam/ByteNet-Releases/releases/download/lite-v1.4.9/ByteNetLite.exe",
-                 "sha256":  "f543ed3927c5430fde6a24b95d5e7032b8cd3f414bfb01831800da54e0d356f4",
-                 "size":  3592192,
-                 "notes":  "Added Show Activity in Discord under Settings -\u003e External Application Preferences with fitted poster artwork and privacy controls; added synced Watch Stats in Profile; added Shareable Playlists with cloud share codes (PL-XXXXXX) and preview import; and smoothed playlist drag-to-reorder.",
-                 "publishedAt":  "2026-12-26T10:46:21Z",
-                 "releaseUrl":  "https://github.com/bytenetteam/ByteNet-Releases/releases/tag/lite-v1.4.9",
+                 "version":  "1.4.10",
+                 "url":  "https://github.com/bytenetteam/ByteNet-Releases/releases/download/lite-v1.4.10/ByteNetLite.exe",
+                 "sha256":  "5a2534ea40069a4156861efc6be0ddee3a1bc33adcdab7fde97ab9250d28bb3c",
+                 "size":  3602432,
+                 "notes":  "Renamed Discord settings tab to Integrations; removed Continue in Browser sign-in option; added single-use Redeem Code support in Settings and on the sign-in screen with live license updates.",
+                 "publishedAt":  "2026-12-26T12:10:18Z",
+                 "releaseUrl":  "https://github.com/bytenetteam/ByteNet-Releases/releases/tag/lite-v1.4.10",
                  "mandatory":  false
              },
     "mobile":  {
-                   "version":  "3.0.9",
-                   "versionCode":  9,
-                   "url":  "https://github.com/bytenetteam/ByteNet-Releases/releases/download/mobile-v3.0.9/ByteNet-Mobile.apk",
-                   "sha256":  "dcd228046eba7022d154b4b70439c7cc4c2674d3c8cd0661cc01730a1f84b515",
-                   "size":  31732536,
-                   "notes":  "Added synced Watch Stats in Settings, and added Shareable Playlists with cloud share codes (PL-XXXXXX), preview import, copy, and native share.",
-                   "publishedAt":  "2026-12-26T10:46:21Z",
-                   "releaseUrl":  "https://github.com/bytenetteam/ByteNet-Releases/releases/tag/mobile-v3.0.9",
+                   "version":  "3.0.10",
+                   "versionCode":  10,
+                   "url":  "https://github.com/bytenetteam/ByteNet-Releases/releases/download/mobile-v3.0.10/ByteNet-Mobile.apk",
+                   "sha256":  "cbc1d1bd1b40a28958d83b2535f1a0df777db66bd7744e611e127656459adf83",
+                   "size":  31740413,
+                   "notes":  "Removed Use Device Google Account option in favor of in-app Google sign-in; added single-use Redeem Code support in Settings and on the pending activation screen with live license updates.",
+                   "publishedAt":  "2026-12-26T12:10:18Z",
+                   "releaseUrl":  "https://github.com/bytenetteam/ByteNet-Releases/releases/tag/mobile-v3.0.10",
                    "mandatory":  false
                }
 }
